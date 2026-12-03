@@ -1,0 +1,6 @@
+{
+  "name": "Waraqa Scan — مسح المستندات وإدارة PDF",
+  "description": "تطبيق ذكي لمسح المستندات، اكتشاف الحواف تلقائيًا، تحسين الصور وإزالة الظلال، إضافة التوقيع، وعرض وإدارة ملفات PDF بدعم كامل للعربية والإنجليزية.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

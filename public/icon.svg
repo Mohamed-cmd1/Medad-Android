@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#581C87" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Scanner Corner Brackets -->
+  <path d="M126 176V138C126 131.4 131.4 126 138 126H176" fill="none" stroke="#E9D5FF" stroke-width="18" stroke-linecap="round" />
+  <path d="M336 126H374C380.6 126 386 131.4 386 138V176" fill="none" stroke="#E9D5FF" stroke-width="18" stroke-linecap="round" />
+  <path d="M386 336V374C386 380.6 380.6 386 374 386H336" fill="none" stroke="#E9D5FF" stroke-width="18" stroke-linecap="round" />
+  <path d="M176 386H138C131.4 386 126 380.6 126 374V336" fill="none" stroke="#E9D5FF" stroke-width="18" stroke-linecap="round" />
+  <!-- Document Sheet -->
+  <path d="M180 164H292L332 204V348H180Z" rx="16" fill="#FFFFFF" />
+  <path d="M292 164V204H332Z" fill="#D8B4FE" />
+  <!-- Scan Beam Line -->
+  <rect x="164" y="254" width="184" height="14" rx="7" fill="#7E22CE" />
+  <!-- Document Lines -->
+  <rect x="206" y="216" width="70" height="12" rx="6" fill="#C084FC" />
+  <rect x="206" y="294" width="100" height="12" rx="6" fill="#E9D5FF" />
+</svg>

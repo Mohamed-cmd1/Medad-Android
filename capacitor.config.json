@@ -1,0 +1,9 @@
+{
+  "appId": "com.wamda.scanner",
+  "appName": "مِداد | Medad",
+  "webDir": "dist",
+  "backgroundColor": "#FAF8FC",
+  "android": {
+    "allowMixedContent": false
+  }
+}
